@@ -24,7 +24,7 @@ df = df.set_index("날짜")
 df['실제매출액'] = df['매출액'] * (1 - df['할인율'])
 
 # 데이터프레임 표시
-st.dataframe(df)
+# st.dataframe(df)
 
 # 실제매출액의 일별 합계 바차트
 daily_sales = df['실제매출액'].resample('D').sum()
